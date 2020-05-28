@@ -5,7 +5,7 @@ Install<br/>
 Clear cacehe<br/>
 `npm cache clean --force`<br/>
 Run<br/>
-`npm run serve`
+`npm run serve`<br/>
 Build<br/>
-`npm run build`
+`npm run build`<br/>
 
