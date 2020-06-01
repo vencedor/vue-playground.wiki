@@ -1,5 +1,5 @@
-`git init`
-`git add .`
-`git commit -m "first commit"`
-`git remote add origin https://github.com/path-to.git`
-`git push -u origin master`
+<br/>git init
+<br/>git add .
+<br/>git commit -m "first commit"
+<br/>git remote add origin https://github.com/path-to.git
+<br/>git push -u origin master
